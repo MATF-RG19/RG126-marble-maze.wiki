@@ -11,6 +11,6 @@
 
 
 ## Trenutni izgled 
-<img src="https://github.com/MATF-RG19/RG126-marble-maze/blob/master/izvestaj1.gif">
+<img src="https://github.com/MATF-RG19/RG126-marble-maze/blob/master/screenshots/izvestaj1.gif">
 
 
