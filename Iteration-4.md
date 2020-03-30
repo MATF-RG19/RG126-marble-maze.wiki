@@ -3,8 +3,9 @@
 * Popravljeno kretanje
 
 
+
 ## Plan za sledecu iteraciju
-* Postavljenje cilja
+* Postavljenje tekstura
 
 
 ## Trenutni izgled 
